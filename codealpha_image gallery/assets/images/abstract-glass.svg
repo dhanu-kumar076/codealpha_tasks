@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Amber Refraction">
+  <defs>
+    <linearGradient id="glassBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141e3c"/>
+      <stop offset="50%" stop-color="#283d6e"/>
+      <stop offset="100%" stop-color="#0f1526"/>
+    </linearGradient>
+    <linearGradient id="amberRibbon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0c9"/>
+      <stop offset="38%" stop-color="#eda44b"/>
+      <stop offset="78%" stop-color="#b55221"/>
+      <stop offset="100%" stop-color="#481d18"/>
+    </linearGradient>
+    <linearGradient id="ivoryWave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#dce7f7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#35528d" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#glassBg)"/>
+  <path d="M-80,320 C160,120 340,560 880,260 L880,580 C440,780 180,420 -80,680 Z" fill="url(#amberRibbon)" opacity="0.88"/>
+  <path d="M-60,540 C220,340 420,820 880,470 L880,760 C460,980 200,620 -60,860 Z" fill="url(#ivoryWave)"/>
+  <path d="M-100,120 C190,260 440,40 860,210 L860,360 C440,210 180,420 -100,260 Z" fill="url(#ivoryWave)" opacity="0.65"/>
+  <path d="M60,720 C260,540 520,890 860,670 L860,920 C480,1040 240,780 60,980 Z" fill="url(#amberRibbon)" opacity="0.65"/>
+  <!-- Specular highlights -->
+  <path d="M30,365 C220,210 420,515 780,320" fill="none" stroke="#fff7e6" stroke-width="5" stroke-opacity="0.72"/>
+  <path d="M120,625 C310,480 490,760 770,560" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity="0.55"/>
+</svg>

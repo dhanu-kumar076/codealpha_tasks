@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Nordic Mist">
+  <defs>
+    <linearGradient id="dawnSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c4f65"/>
+      <stop offset="48%" stop-color="#879ab0"/>
+      <stop offset="82%" stop-color="#d7c2b0"/>
+      <stop offset="100%" stop-color="#efd5b5"/>
+    </linearGradient>
+    <radialGradient id="sunHaze" cx="62%" cy="44%" r="38%">
+      <stop offset="0%" stop-color="#fff0d4" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#efd5b5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mistBand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e9dfd5" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ede4da" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#e9dfd5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#dawnSky)"/>
+  <rect width="800" height="1000" fill="url(#sunHaze)"/>
+  <!-- Distant ridge -->
+  <path d="M0,450 L120,390 L240,425 L390,340 L540,405 L690,355 L800,395 L800,1000 L0,1000 Z" fill="#6f8093"/>
+  <rect y="400" width="800" height="150" fill="url(#mistBand)"/>
+  <!-- Midground ridge -->
+  <path d="M0,560 L150,495 L290,540 L455,460 L620,520 L800,470 L800,1000 L0,1000 Z" fill="#4f6073"/>
+  <rect y="520" width="800" height="160" fill="url(#mistBand)"/>
+  <!-- Lower forested ridge -->
+  <path d="M0,695 L90,655 L210,680 L345,610 L495,665 L650,605 L800,650 L800,1000 L0,1000 Z" fill="#314152"/>
+  <rect y="655" width="800" height="165" fill="url(#mistBand)"/>
+  <!-- Foreground silhouette ridge & subtle pines -->
+  <path d="M0,835 L160,775 L330,815 L510,750 L680,795 L800,760 L800,1000 L0,1000 Z" fill="#1b2632"/>
+  <g fill="#1b2632">
+    <polygon points="110,790 124,725 138,790"/>
+    <polygon points="145,785 162,705 179,785"/>
+    <polygon points="485,762 500,690 515,762"/>
+    <polygon points="518,756 534,678 550,756"/>
+    <polygon points="660,798 674,730 688,798"/>
+  </g>
+</svg>

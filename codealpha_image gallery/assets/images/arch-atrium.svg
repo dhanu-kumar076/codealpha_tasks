@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Solar Atrium">
+  <defs>
+    <linearGradient id="wallBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e5ddd0"/>
+      <stop offset="55%" stop-color="#cfc3b2"/>
+      <stop offset="100%" stop-color="#9e8e7b"/>
+    </linearGradient>
+    <linearGradient id="sunBeam1" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.88"/>
+      <stop offset="60%" stop-color="#f2c482" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#d8974e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sunBeam2" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#fff8e6" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#e8b878" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stairFace" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#76685a"/>
+      <stop offset="100%" stop-color="#4e443b"/>
+    </linearGradient>
+    <linearGradient id="stairTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ebd9be"/>
+      <stop offset="100%" stop-color="#c3b19a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#wallBg)"/>
+  <!-- Deep concrete alcove -->
+  <polygon points="0,0 520,0 520,760 0,880" fill="#bfb3a2"/>
+  <polygon points="520,0 800,0 800,1000 520,760" fill="#7c7063"/>
+  <!-- Skylight grid -->
+  <polygon points="120,0 440,0 380,140 80,140" fill="#3a332d"/>
+  <polygon points="145,15 280,15 250,122 105,122" fill="#fff7e3"/>
+  <polygon points="300,15 415,15 365,122 268,122" fill="#ffefd0"/>
+  <!-- Sunbeams -->
+  <polygon points="105,122 250,122 680,790 360,880" fill="url(#sunBeam1)"/>
+  <polygon points="268,122 365,122 800,660 660,720" fill="url(#sunBeam2)"/>
+  <!-- Travertine stepped stairs -->
+  <g>
+    <polygon points="60,820 560,670 670,730 160,895" fill="url(#stairTop)"/>
+    <polygon points="60,820 160,895 160,940 60,865" fill="url(#stairFace)"/>
+    <polygon points="120,760 560,625 650,675 210,820" fill="url(#stairTop)"/>
+    <polygon points="120,760 210,820 210,862 120,800" fill="url(#stairFace)"/>
+    <polygon points="180,702 560,582 635,624 255,752" fill="url(#stairTop)"/>
+    <polygon points="180,702 255,752 255,790 180,740" fill="url(#stairFace)"/>
+    <polygon points="240,645 560,540 620,575 300,685" fill="url(#stairTop)"/>
+    <polygon points="240,645 300,685 300,720 240,680" fill="url(#stairFace)"/>
+  </g>
+  <!-- Floor shadow & light patch -->
+  <polygon points="0,880 520,760 800,1000 0,1000" fill="#5e5348"/>
+  <polygon points="210,890 540,785 730,960 350,1000" fill="#e5c89b" opacity="0.65"/>
+  <!-- Minimal architectural column -->
+  <rect x="610" y="180" width="64" height="680" fill="#564c43"/>
+  <rect x="610" y="180" width="18" height="680" fill="#b49d84" opacity="0.6"/>
+</svg>
